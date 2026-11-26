@@ -1,0 +1,1 @@
+**Card images taken from:** https://www.figma.com/design/YxV6EmoYhigfP7oSL6Xroz/Classic-Playing-Cards--Community-?node-id=1-49546&p=f&t=XXTYh5zn1JaK8VF4-0
